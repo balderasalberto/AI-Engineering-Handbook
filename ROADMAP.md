@@ -1,28 +1,80 @@
-# AI Engineering Handbook
+# AI Engineering Handbook Roadmap
 
-Repositorio dedicado al aprendizaje y documentación práctica de **AI Engineering**.
+## Visión del proyecto
 
-## Objetivo
+Construir un handbook práctico para aprender y desarrollar sistemas modernos basados en Inteligencia Artificial.
 
-Crear una guía completa y práctica sobre la construcción de sistemas modernos basados en Inteligencia Artificial.
+El objetivo es cubrir desde los fundamentos de los modelos de lenguaje hasta arquitecturas profesionales con agentes, herramientas y sistemas RAG.
 
-Los temas principales incluyen:
+---
 
+# Fases del aprendizaje
+
+## Fase 1 - Fundamentos
+
+Estado: En progreso
+
+Temas:
+
+- ¿Qué es AI Engineering?
 - Large Language Models (LLMs)
-- Prompt Engineering
-- Context Engineering
-- Structured Outputs
-- Tools y Function Calling
+- Tokens
+- Embeddings
+- Context Window
+- Arquitectura Transformer
+- Inferencia
+
+---
+
+## Fase 2 - Prompt Engineering
+
+Estado: Planeado
+
+Temas:
+
+- Zero Shot Prompting
+- Few Shot Prompting
+- Prompt Templates
+- Prompt Chaining
+- Buenas prácticas
+
+---
+
+## Fase 3 - Context Engineering
+
+Estado: Planeado
+
+Temas:
+
+- Gestión del contexto
+- Memoria
+- Recuperación de información
+- Optimización de contexto
+
+---
+
+## Fase 4 - Agents
+
+Estado: Planeado
+
+Temas:
+
+- Agent Architecture
+- Planning
+- Tools
+- Memory
+- Multi-Agent Systems
+
+---
+
+## Fase 5 - Proyecto Final
+
+Construcción de un sistema completo de AI Engineering integrando:
+
+- LLM
+- RAG
+- Tools
 - Agents
-- RAG (Retrieval Augmented Generation)
-- MCP (Model Context Protocol)
-- Evaluación de sistemas de IA
-
-## Estructura del proyecto
-
-```text
-docs/          Documentación principal
-examples/      Ejemplos prácticos
-exercises/     Ejercicios
-diagrams/      Diagramas de arquitectura
-resources/     Recursos adicionales
+- MCP
+- Evaluations
+- Observability
