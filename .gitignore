@@ -1,0 +1,49 @@
+# ─── IDEs ───────────────────────────────────────────────
+/.idea/
+/.vscode/
+*.iml
+*.iws
+*.ipr
+
+# ─── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ─── Node.js ─────────────────────────────────────────────
+node_modules/
+.npm
+*.log
+.next/
+.nuxt/
+
+# ─── Jupyter ─────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── Secrets / Credenciales ──────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# ─── OS ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Temporales ──────────────────────────────────────────
+*.tmp
+*.bak
+*.swp
+*~

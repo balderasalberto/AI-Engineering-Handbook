@@ -1,0 +1,12 @@
+---
+title: Transformer overview
+---
+flowchart TD
+    Entrada[Tokens de entrada] --> Embeddings[Embeddings]
+    Embeddings --> Bloque1[Transformer Block]
+    Bloque1 --> Attention[Self-Attention]
+    Attention --> FFN[Feed-Forward Network]
+    FFN --> BloqueN[Transformer Blocks x N]
+    BloqueN --> Logits[Logits sobre vocabulario]
+    Logits --> Token[Próximo token]
+

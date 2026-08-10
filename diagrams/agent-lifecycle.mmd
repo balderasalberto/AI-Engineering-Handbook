@@ -1,0 +1,13 @@
+---
+title: Agent lifecycle
+---
+flowchart TD
+    Objetivo[Objetivo del usuario] --> Plan[Planificación]
+    Plan --> Decision{¿Necesita tool?}
+    Decision -->|sí| Tool[Ejecutar tool]
+    Tool --> Observacion[Observar resultado]
+    Observacion --> Plan
+    Decision -->|no| Respuesta[Generar respuesta]
+    Respuesta --> Evaluacion[Evaluación / guardrails]
+    Evaluacion --> Usuario[Usuario]
+

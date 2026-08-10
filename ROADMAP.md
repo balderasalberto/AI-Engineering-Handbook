@@ -1,80 +1,35 @@
-# AI Engineering Handbook Roadmap
+# 🗺️ Roadmap — AI Engineering Handbook
 
-## Visión del proyecto
-
-Construir un handbook práctico para aprender y desarrollar sistemas modernos basados en Inteligencia Artificial.
-
-El objetivo es cubrir desde los fundamentos de los modelos de lenguaje hasta arquitecturas profesionales con agentes, herramientas y sistemas RAG.
+Este documento describe la evolución planificada del handbook, organizada por fases y módulos.
 
 ---
 
-# Fases del aprendizaje
+## ✅ Fase 1 — Fundamentos (en progreso)
+- [ ] Conceptos básicos de LLMs
+- [ ] Prompting básico y avanzado
+- [ ] Tokenización y contexto
 
-## Fase 1 - Fundamentos
+## 🔄 Fase 2 — Context Engineering
+- [ ] Gestión del contexto
+- [ ] Ventanas de contexto
+- [ ] Técnicas de compresión de contexto
 
-Estado: En progreso
+## 📅 Fase 3 — Tools & Structured Outputs
+- [ ] Integración de herramientas externas
+- [ ] Function Calling
+- [ ] Salidas estructuradas (JSON, XML)
 
-Temas:
+## 📅 Fase 4 — Agentes
+- [ ] Arquitecturas de agentes
+- [ ] ReAct, CoT, ToT
+- [ ] Multi-agente
 
-- ¿Qué es AI Engineering?
-- Large Language Models (LLMs)
-- Tokens
-- Embeddings
-- Context Window
-- Arquitectura Transformer
-- Inferencia
-
----
-
-## Fase 2 - Prompt Engineering
-
-Estado: Planeado
-
-Temas:
-
-- Zero Shot Prompting
-- Few Shot Prompting
-- Prompt Templates
-- Prompt Chaining
-- Buenas prácticas
+## 📅 Fase 5 — Evaluaciones & MCP
+- [ ] Estrategias de evaluación
+- [ ] Model Context Protocol (MCP)
+- [ ] Benchmarks
 
 ---
 
-## Fase 3 - Context Engineering
+> Última actualización: 2026-08-06
 
-Estado: Planeado
-
-Temas:
-
-- Gestión del contexto
-- Memoria
-- Recuperación de información
-- Optimización de contexto
-
----
-
-## Fase 4 - Agents
-
-Estado: Planeado
-
-Temas:
-
-- Agent Architecture
-- Planning
-- Tools
-- Memory
-- Multi-Agent Systems
-
----
-
-## Fase 5 - Proyecto Final
-
-Construcción de un sistema completo de AI Engineering integrando:
-
-- LLM
-- RAG
-- Tools
-- Agents
-- MCP
-- Evaluations
-- Observability

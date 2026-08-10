@@ -1,0 +1,11 @@
+---
+title: Tokenization flow
+---
+flowchart LR
+    Texto[Texto plano] --> Tokenizer[Tokenizer]
+    Tokenizer --> Tokens[Tokens]
+    Tokens --> IDs[IDs numéricos]
+    IDs --> LLM[LLM]
+    LLM --> OutputTokens[Tokens de salida]
+    OutputTokens --> TextoSalida[Texto generado]
+

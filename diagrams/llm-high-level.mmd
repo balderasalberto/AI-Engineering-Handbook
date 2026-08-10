@@ -1,0 +1,9 @@
+---
+title: LLM high-level application context
+---
+flowchart LR
+    Usuario[Usuario] -->|mensaje| Aplicacion[Aplicación]
+    Aplicacion -->|prompt + contexto| LLM[LLM]
+    LLM -->|tokens generados| Aplicacion
+    Aplicacion -->|respuesta| Usuario
+
